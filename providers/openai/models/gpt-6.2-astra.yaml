@@ -7,7 +7,7 @@ max_output_tokens: 0
 pricing:
     input_per_m_tokens: 8
     output_per_m_tokens: 40
-    cache_read_per_m_tokens: null
+    cache_read_per_m_tokens: 0.39999999999999997
     cache_write_per_m_tokens: null
     reasoning_per_m_tokens: null
     image_per_tile: null
@@ -35,13 +35,13 @@ lifecycle:
     sunset_date: null
     successor: null
 source: auto:litellm+models_dev+openrouter
-updated_at: "2026-11-23"
+updated_at: "2026-11-30"
 tier: standard
 sources:
     pricing:
-        url: "https://openrouter.ai/api/v1/models"
-        verified_at: "2026-11-23"
-        verified_by: scraper-openrouter
-        snapshot_sha256: 312a03d2e4ef417a57d989901995bb769ab28179237debe722586a6954df8ef2
+        url: "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+        verified_at: "2026-11-30"
+        verified_by: scraper-litellm
+        snapshot_sha256: 50d6726d4702db49be3522eb58959cd82eb81095f4fd7a6517c8778b2d109ab3
         snapshot_branch: snapshots
-        confidence: medium
+        confidence: high

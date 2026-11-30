@@ -39,9 +39,9 @@ updated_at: "2026-02-28"
 tier: standard
 sources:
     pricing:
-        url: "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-        verified_at: "2026-08-07"
-        verified_by: scraper-litellm
-        snapshot_sha256: 53585f8fcf919a78d58600fd830a8a52000679a7c49d99dadff08d75ab9a39a0
+        url: "https://models.dev/api.json"
+        verified_at: "2026-11-30"
+        verified_by: scraper-models_dev
+        snapshot_sha256: 645d145c1ab80ac8461cd5dcfe2d5ca40ce0fa06c329e632d9622ae05603a64b
         snapshot_branch: snapshots
         confidence: medium

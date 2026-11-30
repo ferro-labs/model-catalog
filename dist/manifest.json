@@ -1,10 +1,10 @@
 {
-  "version": "v2026.11.23",
+  "version": "v2026.11.30",
   "schema_version": 2,
-  "generated_at": "2026-11-23T19:08:12Z",
-  "catalog_sha256": "08977cec3bf55131ef318d5f8da9f19c24a465ea9c83dff61bcc49797dd6a307",
-  "catalog_url": "/v1/08977cec3bf55131ef318d5f8da9f19c24a465ea9c83dff61bcc49797dd6a307.json",
-  "git_sha": "5fff1cefd08ac2800c022c28b1893a5a543cf828",
+  "generated_at": "2026-11-30T18:47:01Z",
+  "catalog_sha256": "153229bab9ff298ec7675256acae94e9cb4dc0b69e6795eb4e012654ed9ec35e",
+  "catalog_url": "/v1/153229bab9ff298ec7675256acae94e9cb4dc0b69e6795eb4e012654ed9ec35e.json",
+  "git_sha": "f0cead367329ef8cf5828e5e42e601159915123c",
   "providers": [
     {
       "id": "ai21",
@@ -90,8 +90,8 @@
     {
       "id": "azure",
       "model_count": 249,
-      "sha256": "23702843b1811052325666eebdf66d521f632b15b6578f7ac48ef914c9837894",
-      "url": "/v1/providers/azure/23702843b1811052325666eebdf66d521f632b15b6578f7ac48ef914c9837894.json",
+      "sha256": "c00906928d17264272c3a2b19d1640e7ff4b413327df648767526abacccaffd9",
+      "url": "/v1/providers/azure/c00906928d17264272c3a2b19d1640e7ff4b413327df648767526abacccaffd9.json",
       "display_name": "Azure OpenAI",
       "category": "cloud",
       "description": "OpenAI models via Microsoft Azure",
@@ -171,9 +171,9 @@
     },
     {
       "id": "databricks",
-      "model_count": 30,
-      "sha256": "0d825127305aca7b3df920206c8803d518b9524ec0ee54fc0cbd7ab9de254bb4",
-      "url": "/v1/providers/databricks/0d825127305aca7b3df920206c8803d518b9524ec0ee54fc0cbd7ab9de254bb4.json",
+      "model_count": 32,
+      "sha256": "990e311d9070ed4e2a9f856f6e7f3f40f5f59ee96268f36aa41b795a6968e596",
+      "url": "/v1/providers/databricks/990e311d9070ed4e2a9f856f6e7f3f40f5f59ee96268f36aa41b795a6968e596.json",
       "display_name": "Databricks",
       "category": "cloud",
       "description": "Foundation Model APIs on Databricks",
@@ -191,9 +191,9 @@
     },
     {
       "id": "deepinfra",
-      "model_count": 113,
-      "sha256": "c51813be63ab0cb8241d8c605433ff151039870275cfb09378a0d52e15cbe1f3",
-      "url": "/v1/providers/deepinfra/c51813be63ab0cb8241d8c605433ff151039870275cfb09378a0d52e15cbe1f3.json",
+      "model_count": 123,
+      "sha256": "876c70c47071b2eb353cd2c2423c91aa762060693cbcc2315d345435675bc7e9",
+      "url": "/v1/providers/deepinfra/876c70c47071b2eb353cd2c2423c91aa762060693cbcc2315d345435675bc7e9.json",
       "display_name": "DeepInfra",
       "logo_url": "https://deepinfra.com/favicon.svg",
       "category": "open-source",
@@ -521,9 +521,9 @@
     },
     {
       "id": "openai",
-      "model_count": 178,
-      "sha256": "f852db659be242b022b497dc402029a60df3e3005f1405a3fa056ff689d647f9",
-      "url": "/v1/providers/openai/f852db659be242b022b497dc402029a60df3e3005f1405a3fa056ff689d647f9.json",
+      "model_count": 182,
+      "sha256": "7d18ae392f30b2a9321e2bcf003a044b253d7085ea2fc73e42242a88bb554f2d",
+      "url": "/v1/providers/openai/7d18ae392f30b2a9321e2bcf003a044b253d7085ea2fc73e42242a88bb554f2d.json",
       "display_name": "OpenAI",
       "logo_url": "https://cdn.openai.com/API/logo-assets/openai-logomark.svg",
       "category": "frontier",
@@ -533,8 +533,8 @@
     {
       "id": "openrouter",
       "model_count": 391,
-      "sha256": "a0425422d68716a36d83a0a475af5e53b98cae8fe071ec0412fd7a73235e0a3d",
-      "url": "/v1/providers/openrouter/a0425422d68716a36d83a0a475af5e53b98cae8fe071ec0412fd7a73235e0a3d.json",
+      "sha256": "e2a463919a88307ee1a8ff735f86cbb516ccde61aabcb313038982372d0a26c8",
+      "url": "/v1/providers/openrouter/e2a463919a88307ee1a8ff735f86cbb516ccde61aabcb313038982372d0a26c8.json",
       "display_name": "OpenRouter",
       "category": "specialized",
       "description": "Unified API across 200+ models",
@@ -645,8 +645,8 @@
     {
       "id": "sarvam",
       "model_count": 2,
-      "sha256": "3c64213dbb51df84e9de8d181f5badaa8eba51afe16b062998415230bea75297",
-      "url": "/v1/providers/sarvam/3c64213dbb51df84e9de8d181f5badaa8eba51afe16b062998415230bea75297.json",
+      "sha256": "0a4038e1aecfb4609d68ed87e3f306768907a7efe1a7ffeba443b3a5c0436459",
+      "url": "/v1/providers/sarvam/0a4038e1aecfb4609d68ed87e3f306768907a7efe1a7ffeba443b3a5c0436459.json",
       "display_name": "Sarvam AI",
       "category": "specialized",
       "description": "Indian language AI models and translation",
@@ -707,8 +707,8 @@
     {
       "id": "vertex_ai",
       "model_count": 172,
-      "sha256": "d7134148119f7b1a217435094b01446b540546de393ffe5bce6b7f326da1615e",
-      "url": "/v1/providers/vertex_ai/d7134148119f7b1a217435094b01446b540546de393ffe5bce6b7f326da1615e.json",
+      "sha256": "f9c220bc5b3cc4eff13ded4811ede380d10d35e270d1ba05b9e7f32af78c3a17",
+      "url": "/v1/providers/vertex_ai/f9c220bc5b3cc4eff13ded4811ede380d10d35e270d1ba05b9e7f32af78c3a17.json",
       "display_name": "Google Vertex AI",
       "category": "cloud",
       "description": "Enterprise AI via Google Cloud Vertex AI",
@@ -848,8 +848,8 @@
     {
       "id": "zai",
       "model_count": 17,
-      "sha256": "26d207b541c6dcd654c95f70b3a133554730f18178f378b2bba9d6ba43f37338",
-      "url": "/v1/providers/zai/26d207b541c6dcd654c95f70b3a133554730f18178f378b2bba9d6ba43f37338.json",
+      "sha256": "28494f95fa27730d43a7df5a26c1f3a6df89f53f6e7fc3e9877188cb4fc566dc",
+      "url": "/v1/providers/zai/28494f95fa27730d43a7df5a26c1f3a6df89f53f6e7fc3e9877188cb4fc566dc.json",
       "display_name": "Zai",
       "category": "specialized",
       "description": "Specialized AI model inference",
@@ -857,7 +857,7 @@
     }
   ],
   "stats": {
-    "total_models": 2986,
+    "total_models": 3002,
     "total_providers": 83
   }
 }

@@ -5,8 +5,8 @@ mode: chat
 context_window: 131072
 max_output_tokens: 131072
 pricing:
-    input_per_m_tokens: 0.65
-    output_per_m_tokens: 0.75
+    input_per_m_tokens: 0.85
+    output_per_m_tokens: 0.85
     cache_read_per_m_tokens: null
     cache_write_per_m_tokens: null
     reasoning_per_m_tokens: null
@@ -35,13 +35,13 @@ lifecycle:
     sunset_date: null
     successor: null
 source: "https://deepinfra.com/pricing"
-updated_at: "2026-02-28"
+updated_at: "2026-11-30"
 tier: standard
 sources:
     pricing:
         url: "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-        verified_at: "2026-08-07"
+        verified_at: "2026-11-30"
         verified_by: scraper-litellm
-        snapshot_sha256: a9634e2a421df5436ad2ffcb68baa21f8ec5c5e4ee3df92f4d43681800feb5c8
+        snapshot_sha256: c8851b2e1e1f05b3799881b7da59031b07ea321d047ae2b46a195aff9cf9c905
         snapshot_branch: snapshots
-        confidence: medium
+        confidence: high
