@@ -439,8 +439,8 @@
     "context_window": 32768,
     "max_output_tokens": 32768,
     "pricing": {
-      "input_per_m_tokens": 0.12,
-      "output_per_m_tokens": 0.39,
+      "input_per_m_tokens": 0.36,
+      "output_per_m_tokens": 0.39999999999999997,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -472,15 +472,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "d003704d8de0170154644c55c00f65654d276883955313228f976388aace54b8",
+        "snapshot_sha256": "d8f882afe00fdd85a9de7175427bfa2d7b5c16d68a661b9d5f9975aec177fece",
         "snapshot_branch": "snapshots"
       }
     }
@@ -601,7 +601,7 @@
     "context_window": 40960,
     "max_output_tokens": 40960,
     "pricing": {
-      "input_per_m_tokens": 0.06,
+      "input_per_m_tokens": 0.12,
       "output_per_m_tokens": 0.24,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
@@ -634,15 +634,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "23138ffed7772490b31f2222739d707ff743e0ce8877f671ea52c449b752c293",
+        "snapshot_sha256": "61b0bef0a6d2935a816d7ad22c08ded4317a622192444a189f04403f0e251454",
         "snapshot_branch": "snapshots"
       }
     }
@@ -1935,8 +1935,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "db27a8b7acfa76bc4ec7108ca83b5cbba53a612a8f9c8cf4d88f0b3ed0ff34da",
         "snapshot_branch": "snapshots"
@@ -1951,8 +1951,8 @@
     "context_window": 131072,
     "max_output_tokens": 131072,
     "pricing": {
-      "input_per_m_tokens": 0.65,
-      "output_per_m_tokens": 0.75,
+      "input_per_m_tokens": 0.85,
+      "output_per_m_tokens": 0.85,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -1984,15 +1984,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "a9634e2a421df5436ad2ffcb68baa21f8ec5c5e4ee3df92f4d43681800feb5c8",
+        "snapshot_sha256": "c8851b2e1e1f05b3799881b7da59031b07ea321d047ae2b46a195aff9cf9c905",
         "snapshot_branch": "snapshots"
       }
     }
@@ -3301,6 +3301,50 @@
       }
     }
   },
+  "deepinfra/deepseek-ai/DeepSeek-V4.1-Flash": {
+    "provider": "deepinfra",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "display_name": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.14,
+      "output_per_m_tokens": 0.42,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
+  },
   "deepinfra/google/gemini-2.0-flash-001": {
     "provider": "deepinfra",
     "model_id": "google/gemini-2.0-flash-001",
@@ -3757,6 +3801,104 @@
       }
     }
   },
+  "deepinfra/google/gemma-4-31B-it-Ultra": {
+    "provider": "deepinfra",
+    "model_id": "google/gemma-4-31B-it-Ultra",
+    "display_name": "google/gemma-4-31B-it-Ultra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.27,
+      "output_per_m_tokens": 0.76,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "05aea79d3c5bc302d818894c180d063025ec95cd72893ea3cdaa4b911d1be6d6",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/google/gemma-4-31B-it-turbo": {
+    "provider": "deepinfra",
+    "model_id": "google/gemma-4-31B-it-turbo",
+    "display_name": "google/gemma-4-31B-it-turbo",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.09,
+      "output_per_m_tokens": null,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
+  },
   "deepinfra/google/gemma-4-E4B-it": {
     "provider": "deepinfra",
     "model_id": "google/gemma-4-E4B-it",
@@ -3810,6 +3952,50 @@
         "snapshot_branch": "snapshots"
       }
     }
+  },
+  "deepinfra/inclusionAI/Ling-3.0-flash": {
+    "provider": "deepinfra",
+    "model_id": "inclusionAI/Ling-3.0-flash",
+    "display_name": "inclusionAI/Ling-3.0-flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.06,
+      "output_per_m_tokens": 0.18,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
   },
   "deepinfra/meta-llama/Llama-3.2-11B-Vision-Instruct": {
     "provider": "deepinfra",
@@ -4476,7 +4662,7 @@
     "max_output_tokens": 131072,
     "pricing": {
       "input_per_m_tokens": 0.02,
-      "output_per_m_tokens": 0.03,
+      "output_per_m_tokens": 0.04,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -4508,18 +4694,62 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "flagship",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "34bd3a5bbe7fe3e6415960f3a205e58ecbc3ffbb4a6f8190a0005519e9f1d982",
+        "snapshot_sha256": "a87ff3700ed6bb20e8c00e91b4b6ba3a9ac8c0ea5aa9c340499a98ee7c5da857",
         "snapshot_branch": "snapshots"
       }
     }
+  },
+  "deepinfra/meta-models/Muse-Glimmer-30B": {
+    "provider": "deepinfra",
+    "model_id": "meta-models/Muse-Glimmer-30B",
+    "display_name": "meta-models/Muse-Glimmer-30B",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.3,
+      "output_per_m_tokens": 1.2,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
   },
   "deepinfra/microsoft/WizardLM-2-8x22B": {
     "provider": "deepinfra",
@@ -4621,10 +4851,18 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "ad20c19dae01d90648e58d328a908a51d87aa2c728c98cdbef3cb1806e408bdf",
+        "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "b6656a32049faf631a2ad82356f3186d4ae4307890ecb9dd29b176da2d3b8195",
         "snapshot_branch": "snapshots"
       }
     }
@@ -4637,8 +4875,8 @@
     "context_window": 131072,
     "max_output_tokens": 131072,
     "pricing": {
-      "input_per_m_tokens": 0.02,
-      "output_per_m_tokens": 0.04,
+      "input_per_m_tokens": 0.029,
+      "output_per_m_tokens": 0.03,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -4670,15 +4908,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "8d163734a4f296a9d7c6fa03a47ccf28b20d37521f6347323ca2205d9add627e",
+        "snapshot_sha256": "189bb00948a938249e64a1b682fc0dd91952c00e24f79109d0a0724526078531",
         "snapshot_branch": "snapshots"
       }
     }
@@ -4783,8 +5021,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "8625dbd589b5852c0386a3abf061e67b88d4892d9fb9192f95cd91c2fc2a2d11",
         "snapshot_branch": "snapshots"
@@ -5285,6 +5523,182 @@
       }
     }
   },
+  "deepinfra/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B": {
+    "provider": "deepinfra",
+    "model_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
+    "display_name": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.075,
+      "output_per_m_tokens": null,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
+  },
+  "deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {
+    "provider": "deepinfra",
+    "model_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+    "display_name": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.5,
+      "output_per_m_tokens": 2.2,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
+  },
+  "deepinfra/nvidia/NVIDIA-Nemotron-3.5-Lightning": {
+    "provider": "deepinfra",
+    "model_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning",
+    "display_name": "nvidia/NVIDIA-Nemotron-3.5-Lightning",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.06,
+      "output_per_m_tokens": 0.16,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
+  },
+  "deepinfra/nvidia/NVIDIA-Nemotron-3.5-Super-VL": {
+    "provider": "deepinfra",
+    "model_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+    "display_name": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.15,
+      "output_per_m_tokens": 0.5,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
+  },
   "deepinfra/nvidia/NVIDIA-Nemotron-Nano-9B-v2": {
     "provider": "deepinfra",
     "model_id": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
@@ -5390,8 +5804,60 @@
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "3368b609ddadab907d01d477934b926daef5d6d51e3561fdab46a85a60fbdf31",
         "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "a11584d26a6cabd1b342182d47977320a04da64fa95b648cc6048870a756ba16",
+        "snapshot_branch": "snapshots"
       }
     }
+  },
+  "deepinfra/openai/gpt-oss-120b-Ultra": {
+    "provider": "deepinfra",
+    "model_id": "openai/gpt-oss-120b-Ultra",
+    "display_name": "openai/gpt-oss-120b-Ultra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": null,
+      "output_per_m_tokens": 0.95,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
   },
   "deepinfra/openai/gpt-oss-20b": {
     "provider": "deepinfra",

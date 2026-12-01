@@ -684,11 +684,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "53585f8fcf919a78d58600fd830a8a52000679a7c49d99dadff08d75ab9a39a0",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "645d145c1ab80ac8461cd5dcfe2d5ca40ce0fa06c329e632d9622ae05603a64b",
         "snapshot_branch": "snapshots"
       }
     }
@@ -746,6 +746,50 @@
         "snapshot_branch": "snapshots"
       }
     }
+  },
+  "databricks/databricks-glm-5-3": {
+    "provider": "databricks",
+    "model_id": "databricks-glm-5-3",
+    "display_name": "databricks-glm-5-3",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.4,
+      "output_per_m_tokens": null,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
   },
   "databricks/databricks-gpt-5": {
     "provider": "databricks",
@@ -908,6 +952,50 @@
         "snapshot_branch": "snapshots"
       }
     }
+  },
+  "databricks/databricks-gpt-5-3-codex": {
+    "provider": "databricks",
+    "model_id": "databricks-gpt-5-3-codex",
+    "display_name": "databricks-gpt-5-3-codex",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.75,
+      "output_per_m_tokens": 14.0,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
   },
   "databricks/databricks-gpt-5-mini": {
     "provider": "databricks",
@@ -1276,11 +1364,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "691695680554a71765eeec85687822b53549ea193566b1870849b12beab9e099",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "1ed2b2065a0b9656faded7c7b78937933599c7420a3c9bf86449ac0a740d7b8e",
         "snapshot_branch": "snapshots"
       }
     }
@@ -1384,11 +1472,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "7e5a2dae6e029b2eb7791e9d55cc2b9bd2a36c741d21728323827531b1f4760d",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "733b6ba66f23a19321faf7146757df975c6b739941fa6fcaf8fdb334bbbaab97",
         "snapshot_branch": "snapshots"
       }
     }
@@ -1438,11 +1526,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "070e6f6f3b6bf82dbef81ca60d30fc7ce6bc736f123be960a6d1da313f3dc327",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "6bac7aad1f124e03635ca44179c02313ba848dbaefe00a40698d7b886cbd4c24",
         "snapshot_branch": "snapshots"
       }
     }
