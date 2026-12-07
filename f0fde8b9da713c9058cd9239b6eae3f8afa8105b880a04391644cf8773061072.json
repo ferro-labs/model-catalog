@@ -1,0 +1,1 @@
+{"provider":"anthropic","model_id":"claude-mythos-5","source_url":"https://openrouter.ai/api/v1/models","input_per_m_tokens":10,"output_per_m_tokens":50}
