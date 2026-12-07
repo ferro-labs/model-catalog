@@ -5,9 +5,9 @@ mode: chat
 context_window: 131072
 max_output_tokens: 32768
 pricing:
-    input_per_m_tokens: 0.075
-    output_per_m_tokens: 0.3
-    cache_read_per_m_tokens: 0.0375
+    input_per_m_tokens: 0.16999999999999998
+    output_per_m_tokens: 0.36
+    cache_read_per_m_tokens: 0.09
     cache_write_per_m_tokens: null
     reasoning_per_m_tokens: null
     image_per_tile: null
@@ -35,13 +35,13 @@ lifecycle:
     sunset_date: null
     successor: null
 source: "https://models.dev/groq/openai/gpt-oss-20b"
-updated_at: "2026-02-28"
+updated_at: "2026-12-07"
 tier: standard
 sources:
     pricing:
         url: "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-        verified_at: "2026-08-07"
+        verified_at: "2026-12-07"
         verified_by: scraper-litellm
-        snapshot_sha256: bc542486560ec81557910366fe131ffee52bfc37131be136c93542c9a582125d
+        snapshot_sha256: e691307973be6a0ce62dedae49da477d837a5eafb3ddf5eda269c5f67ce38881
         snapshot_branch: snapshots
         confidence: high

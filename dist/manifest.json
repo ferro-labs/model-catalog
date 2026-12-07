@@ -1,10 +1,10 @@
 {
-  "version": "v2026.12.01",
+  "version": "v2026.12.07",
   "schema_version": 2,
-  "generated_at": "2026-12-01T04:03:09Z",
-  "catalog_sha256": "153229bab9ff298ec7675256acae94e9cb4dc0b69e6795eb4e012654ed9ec35e",
-  "catalog_url": "/v1/153229bab9ff298ec7675256acae94e9cb4dc0b69e6795eb4e012654ed9ec35e.json",
-  "git_sha": "85de2f8418625d209884165f44cf5b9393603f20",
+  "generated_at": "2026-12-07T18:51:10Z",
+  "catalog_sha256": "487c8d022fe48aee19a5ec0192c1df6b36c1112c901b1bb098b652394c96baa1",
+  "catalog_url": "/v1/487c8d022fe48aee19a5ec0192c1df6b36c1112c901b1bb098b652394c96baa1.json",
+  "git_sha": "0167af940bfb85cc3c381679ffcd3cb75339779b",
   "providers": [
     {
       "id": "ai21",
@@ -48,9 +48,9 @@
     },
     {
       "id": "anthropic",
-      "model_count": 35,
-      "sha256": "f144346c148c1726297411f8cd867d94efb04d15e27e0e34fb3471b42e603a6d",
-      "url": "/v1/providers/anthropic/f144346c148c1726297411f8cd867d94efb04d15e27e0e34fb3471b42e603a6d.json",
+      "model_count": 36,
+      "sha256": "c39ec0ecdf08d7dc9d23c1305f46f42624d12725145c8a70942d08a27e942c5e",
+      "url": "/v1/providers/anthropic/c39ec0ecdf08d7dc9d23c1305f46f42624d12725145c8a70942d08a27e942c5e.json",
       "display_name": "Anthropic",
       "logo_url": "https://anthropic.com/favicon.svg",
       "category": "frontier",
@@ -172,8 +172,8 @@
     {
       "id": "databricks",
       "model_count": 32,
-      "sha256": "990e311d9070ed4e2a9f856f6e7f3f40f5f59ee96268f36aa41b795a6968e596",
-      "url": "/v1/providers/databricks/990e311d9070ed4e2a9f856f6e7f3f40f5f59ee96268f36aa41b795a6968e596.json",
+      "sha256": "a450def7d6d8844502614cb5770a80d153505cd2b3a63c0d040a5c264241bc97",
+      "url": "/v1/providers/databricks/a450def7d6d8844502614cb5770a80d153505cd2b3a63c0d040a5c264241bc97.json",
       "display_name": "Databricks",
       "category": "cloud",
       "description": "Foundation Model APIs on Databricks",
@@ -192,8 +192,8 @@
     {
       "id": "deepinfra",
       "model_count": 123,
-      "sha256": "876c70c47071b2eb353cd2c2423c91aa762060693cbcc2315d345435675bc7e9",
-      "url": "/v1/providers/deepinfra/876c70c47071b2eb353cd2c2423c91aa762060693cbcc2315d345435675bc7e9.json",
+      "sha256": "6c18c83e4eef5fa8bdb7bf763f6f1dbd815b4b3f57d161b29ce924f9bef59d99",
+      "url": "/v1/providers/deepinfra/6c18c83e4eef5fa8bdb7bf763f6f1dbd815b4b3f57d161b29ce924f9bef59d99.json",
       "display_name": "DeepInfra",
       "logo_url": "https://deepinfra.com/favicon.svg",
       "category": "open-source",
@@ -317,8 +317,8 @@
     {
       "id": "groq",
       "model_count": 18,
-      "sha256": "ba41cb4a4e0b759d29a8397d5777f11f3539ed764e323b27adf6cce170e6f32c",
-      "url": "/v1/providers/groq/ba41cb4a4e0b759d29a8397d5777f11f3539ed764e323b27adf6cce170e6f32c.json",
+      "sha256": "351da109fb60a51a711e4dddf8bdabec314fe8129f473f470d7154eabf20ada9",
+      "url": "/v1/providers/groq/351da109fb60a51a711e4dddf8bdabec314fe8129f473f470d7154eabf20ada9.json",
       "display_name": "Groq",
       "logo_url": "https://groq.com/favicon.svg",
       "category": "specialized",
@@ -408,9 +408,9 @@
     },
     {
       "id": "mistral",
-      "model_count": 56,
-      "sha256": "5e76d89f7905c8dfdeb32586124e9fba4a859e9a40ec430978a3542e3b362fe8",
-      "url": "/v1/providers/mistral/5e76d89f7905c8dfdeb32586124e9fba4a859e9a40ec430978a3542e3b362fe8.json",
+      "model_count": 59,
+      "sha256": "b88584cbc4be380703355afd00fe68002b56591b691f73cbe872702967fa5a96",
+      "url": "/v1/providers/mistral/b88584cbc4be380703355afd00fe68002b56591b691f73cbe872702967fa5a96.json",
       "display_name": "Mistral AI",
       "logo_url": "https://mistral.ai/favicon.svg",
       "category": "frontier",
@@ -521,9 +521,9 @@
     },
     {
       "id": "openai",
-      "model_count": 182,
-      "sha256": "7d18ae392f30b2a9321e2bcf003a044b253d7085ea2fc73e42242a88bb554f2d",
-      "url": "/v1/providers/openai/7d18ae392f30b2a9321e2bcf003a044b253d7085ea2fc73e42242a88bb554f2d.json",
+      "model_count": 183,
+      "sha256": "34cb5e6b1ea478d2d96e3f8b878dfbdebf8a29a71713a25231a74cb783b7745a",
+      "url": "/v1/providers/openai/34cb5e6b1ea478d2d96e3f8b878dfbdebf8a29a71713a25231a74cb783b7745a.json",
       "display_name": "OpenAI",
       "logo_url": "https://cdn.openai.com/API/logo-assets/openai-logomark.svg",
       "category": "frontier",
@@ -533,8 +533,8 @@
     {
       "id": "openrouter",
       "model_count": 391,
-      "sha256": "e2a463919a88307ee1a8ff735f86cbb516ccde61aabcb313038982372d0a26c8",
-      "url": "/v1/providers/openrouter/e2a463919a88307ee1a8ff735f86cbb516ccde61aabcb313038982372d0a26c8.json",
+      "sha256": "acb1fdf39e171b119eaa3782a98f4a22cb1691bdb4a33f017003aafa1871c3e6",
+      "url": "/v1/providers/openrouter/acb1fdf39e171b119eaa3782a98f4a22cb1691bdb4a33f017003aafa1871c3e6.json",
       "display_name": "OpenRouter",
       "category": "specialized",
       "description": "Unified API across 200+ models",
@@ -817,8 +817,8 @@
     {
       "id": "wandb",
       "model_count": 40,
-      "sha256": "f51be0d71a0b1523aa21e07d19922f6e7e88349d79e627306c9d3ad27bad1930",
-      "url": "/v1/providers/wandb/f51be0d71a0b1523aa21e07d19922f6e7e88349d79e627306c9d3ad27bad1930.json",
+      "sha256": "9feb7a21d211ce15fec30d4e1634bff793a7697389b77344026706a443443922",
+      "url": "/v1/providers/wandb/9feb7a21d211ce15fec30d4e1634bff793a7697389b77344026706a443443922.json",
       "display_name": "Weights \u0026 Biases",
       "category": "specialized",
       "description": "ML experiment tracking and model registry",
@@ -857,7 +857,7 @@
     }
   ],
   "stats": {
-    "total_models": 3002,
+    "total_models": 3007,
     "total_providers": 83
   }
 }

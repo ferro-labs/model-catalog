@@ -5,8 +5,8 @@ mode: chat
 context_window: 131072
 max_output_tokens: 32766
 pricing:
-    input_per_m_tokens: 0.15
-    output_per_m_tokens: 0.6
+    input_per_m_tokens: 0.33
+    output_per_m_tokens: 0.71
     cache_read_per_m_tokens: 0.075
     cache_write_per_m_tokens: null
     reasoning_per_m_tokens: null
@@ -35,7 +35,7 @@ lifecycle:
     sunset_date: null
     successor: null
 source: "https://models.dev/groq/openai/gpt-oss-120b"
-updated_at: "2026-02-28"
+updated_at: "2026-12-07"
 tier: standard
 sources:
     pricing:

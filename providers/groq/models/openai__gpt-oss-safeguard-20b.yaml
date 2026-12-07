@@ -5,9 +5,9 @@ mode: chat
 context_window: 131072
 max_output_tokens: 65536
 pricing:
-    input_per_m_tokens: 0.075
-    output_per_m_tokens: 0.3
-    cache_read_per_m_tokens: 0.037
+    input_per_m_tokens: 0.16999999999999998
+    output_per_m_tokens: 0.36
+    cache_read_per_m_tokens: 0.09
     cache_write_per_m_tokens: null
     reasoning_per_m_tokens: null
     image_per_tile: null
@@ -35,14 +35,14 @@ lifecycle:
     sunset_date: null
     successor: null
 source: "https://models.dev/groq/openai/gpt-oss-safeguard-20b"
-updated_at: "2026-02-28"
+updated_at: "2026-12-07"
 tier: standard
 sources:
     pricing:
         url: "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-        verified_at: "2026-11-16"
+        verified_at: "2026-12-07"
         verified_by: scraper-litellm
-        snapshot_sha256: 71703f4edc3d7a1764ae75deb02d8c4296f8290f870698a4a996e0ee2df5bf43
+        snapshot_sha256: 059f5465bf50c33679b3e44527d9d505695582d707e24da59b442973560567db
         snapshot_branch: snapshots
         confidence: high
     context:

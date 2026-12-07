@@ -4,7 +4,7 @@ Corroborated changes (≥2 sources agree) are auto-applied in this PR's file dif
 The diffs below come from a single source or disagree between sources — review and
 apply them manually to the model YAML if correct.
 
-## Single-source price diffs (562)
+## Single-source price diffs (554)
 
 - `azure/ada` `pricing.input_per_m_tokens`: null → 0.1100 (litellm only)
 - `azure/ada` `pricing.output_per_m_tokens`: null → 0.0000 (litellm only)
@@ -195,7 +195,6 @@ apply them manually to the model YAML if correct.
 - `github_copilot/gpt-5.3-codex` `pricing.cache_read_per_m_tokens`: null → 0.1750 (litellm only)
 - `github_copilot/gpt-5.3-codex` `pricing.input_per_m_tokens`: null → 1.7500 (litellm only)
 - `github_copilot/gpt-5.3-codex` `pricing.output_per_m_tokens`: null → 14.0000 (litellm only)
-- `groq/qwen/qwen3.6-27b` `pricing.cache_read_per_m_tokens`: null → 0.3000 (models_dev only)
 - `llamagate/nomic-embed-text` `pricing.input_per_m_tokens`: null → 0.0200 (litellm only)
 - `llamagate/nomic-embed-text` `pricing.output_per_m_tokens`: null → 0.0000 (litellm only)
 - `llamagate/qwen3-embedding-8b` `pricing.input_per_m_tokens`: null → 0.0200 (litellm only)
@@ -233,45 +232,40 @@ apply them manually to the model YAML if correct.
 - `novita/xiaomimimo/mimo-v2-flash` `pricing.input_per_m_tokens`: 0.1000 → 0.1100 (litellm only)
 - `novita/xiaomimimo/mimo-v2-flash` `pricing.output_per_m_tokens`: 0.3000 → 0.3300 (litellm only)
 - `novita/zai-org/glm-4.5-air` `pricing.cache_read_per_m_tokens`: null → 0.0250 (litellm only)
-- `openai/gpt-3.5-turbo-0613` `pricing.input_per_m_tokens`: 1.5000 → 1.0000 (openrouter only)
 - `openai/gpt-4o-mini-tts` `pricing.input_per_m_tokens`: 2.5000 → 0.6000 (litellm only)
 - `openai/gpt-4o-mini-tts-2025-03-20` `pricing.input_per_m_tokens`: 2.5000 → 0.6000 (litellm only)
 - `openai/gpt-4o-mini-tts-2025-12-15` `pricing.input_per_m_tokens`: 2.5000 → 0.6000 (litellm only)
 - `openai/gpt-realtime-mini` `pricing.cache_read_per_m_tokens`: null → 0.0600 (litellm only)
 - `openai/text-embedding-ada-002-v2` `pricing.input_per_m_tokens`: null → 0.1000 (litellm only)
 - `openai/text-embedding-ada-002-v2` `pricing.output_per_m_tokens`: null → 0.0000 (litellm only)
-- `openrouter/anthracite-org/magnum-v4-72b` `pricing.cache_read_per_m_tokens`: null → 2.5000 (models_dev only)
+- `openrouter/amazon/nova-2-lite-v1` `pricing.input_per_m_tokens`: 0.3000 → 0.3300 (models_dev only)
+- `openrouter/amazon/nova-2-lite-v1` `pricing.output_per_m_tokens`: 2.5000 → 2.7500 (models_dev only)
 - `openrouter/anthropic/claude-sonnet-5.5` `pricing.cache_read_per_m_tokens`: null → 0.1000 (models_dev only)
+- `openrouter/deepseek/deepseek-chat` `pricing.input_per_m_tokens`: 0.2574 → 0.3200 (models_dev only)
+- `openrouter/deepseek/deepseek-chat` `pricing.output_per_m_tokens`: 1.0287 → 0.8900 (models_dev only)
 - `openrouter/deepseek/deepseek-chat-v3-0324` `pricing.input_per_m_tokens`: 0.2900 → 0.2500 (models_dev only)
 - `openrouter/deepseek/deepseek-chat-v3-0324` `pricing.output_per_m_tokens`: 1.1400 → 1.0000 (models_dev only)
-- `openrouter/deepseek/deepseek-r1-0528` `pricing.output_per_m_tokens`: 2.1500 → 2.1800 (models_dev only)
-- `openrouter/deepseek/deepseek-v3.2` `pricing.cache_read_per_m_tokens`: 0.0280 → 0.1300 (models_dev only)
-- `openrouter/deepseek/deepseek-v3.2` `pricing.input_per_m_tokens`: 0.2800 → 0.2600 (models_dev only)
-- `openrouter/deepseek/deepseek-v3.2` `pricing.output_per_m_tokens`: 0.4200 → 0.3800 (models_dev only)
-- `openrouter/deepseek/deepseek-v4-flash-0731` `pricing.cache_read_per_m_tokens`: 0.0160 → 0.0350 (models_dev only)
-- `openrouter/deepseek/deepseek-v4-flash-0731` `pricing.input_per_m_tokens`: 0.0152 → 0.0456 (models_dev only)
-- `openrouter/deepseek/deepseek-v4-flash-0731` `pricing.output_per_m_tokens`: 1.2800 → 0.2700 (models_dev only)
-- `openrouter/deepseek/deepseek-v4-pro-0813` `pricing.cache_read_per_m_tokens`: null → 0.0999 (models_dev only)
-- `openrouter/deepseek/deepseek-v4-pro-0813` `pricing.input_per_m_tokens`: null → 0.0999 (models_dev only)
+- `openrouter/deepseek/deepseek-v4-flash-0731` `pricing.cache_read_per_m_tokens`: 0.0160 → 0.0150 (models_dev only)
+- `openrouter/deepseek/deepseek-v4-flash-0731` `pricing.input_per_m_tokens`: 0.0152 → 0.0600 (models_dev only)
+- `openrouter/deepseek/deepseek-v4-flash-0731` `pricing.output_per_m_tokens`: 1.2800 → 0.1800 (models_dev only)
+- `openrouter/deepseek/deepseek-v4-pro-0813` `pricing.cache_read_per_m_tokens`: null → 0.1300 (models_dev only)
+- `openrouter/deepseek/deepseek-v4-pro-0813` `pricing.input_per_m_tokens`: null → 0.1259 (models_dev only)
+- `openrouter/deepseek/deepseek-v4-pro-0813` `pricing.output_per_m_tokens`: 5.0000 → 4.4000 (models_dev only)
 - `openrouter/deepseek/deepseek-v4.1-flash` `pricing.cache_read_per_m_tokens`: null → 0.0180 (models_dev only)
-- `openrouter/deepseek/deepseek-v4.1-flash` `pricing.input_per_m_tokens`: 0.0348 → 0.0510 (models_dev only)
-- `openrouter/deepseek/deepseek-v4.1-flash` `pricing.output_per_m_tokens`: 0.6000 → 0.5670 (models_dev only)
+- `openrouter/deepseek/deepseek-v4.1-flash` `pricing.input_per_m_tokens`: 0.0348 → 0.0503 (models_dev only)
+- `openrouter/deepseek/deepseek-v4.1-flash` `pricing.output_per_m_tokens`: 0.6000 → 0.4800 (models_dev only)
 - `openrouter/google/gemma-3-27b-it` `pricing.output_per_m_tokens`: 0.4500 → 0.1600 (models_dev only)
+- `openrouter/google/gemma-4-26b-a4b-it` `pricing.cache_read_per_m_tokens`: 0.0500 → 0.0450 (models_dev only)
+- `openrouter/google/gemma-4-26b-a4b-it` `pricing.output_per_m_tokens`: 0.3000 → 0.2700 (models_dev only)
 - `openrouter/google/gemma-4-31b-it` `pricing.input_per_m_tokens`: 0.0900 → 0.2000 (models_dev only)
 - `openrouter/google/gemma-4-31b-it` `pricing.output_per_m_tokens`: 0.3400 → 0.4000 (models_dev only)
-- `openrouter/gryphe/mythomax-l2-13b` `pricing.cache_read_per_m_tokens`: null → 0.2000 (models_dev only)
-- `openrouter/gryphe/mythomax-l2-13b` `pricing.input_per_m_tokens`: 0.0800 → 0.3000 (models_dev only)
-- `openrouter/gryphe/mythomax-l2-13b` `pricing.output_per_m_tokens`: 0.1100 → 0.5000 (models_dev only)
 - `openrouter/ibm-granite/granite-4.2-8b` `pricing.output_per_m_tokens`: 0.2500 → 0.1500 (models_dev only)
 - `openrouter/inclusionai/ling-3.0-flash-vl` `pricing.cache_read_per_m_tokens`: 0.0042 → 0.0120 (models_dev only)
 - `openrouter/inclusionai/ling-3.0-flash-vl` `pricing.input_per_m_tokens`: 0.0210 → 0.0600 (models_dev only)
 - `openrouter/inclusionai/ling-3.0-flash-vl` `pricing.output_per_m_tokens`: 0.0616 → 0.1800 (models_dev only)
-- `openrouter/inclusionai/ling-3.1-flash` `pricing.cache_read_per_m_tokens`: null → 0.0150 (models_dev only)
-- `openrouter/inclusionai/ling-3.1-flash` `pricing.input_per_m_tokens`: 0.0000 → 0.0750 (models_dev only)
-- `openrouter/inclusionai/ling-3.1-flash` `pricing.output_per_m_tokens`: 0.0000 → 0.2250 (models_dev only)
-- `openrouter/mancer/weaver` `pricing.cache_read_per_m_tokens`: null → 0.3000 (models_dev only)
-- `openrouter/mancer/weaver` `pricing.input_per_m_tokens`: 0.4000 → 0.3000 (models_dev only)
-- `openrouter/mancer/weaver` `pricing.output_per_m_tokens`: 0.7500 → 0.5000 (models_dev only)
+- `openrouter/inclusionai/ling-3.1-flash` `pricing.cache_read_per_m_tokens`: null → 0.0600 (models_dev only)
+- `openrouter/inclusionai/ling-3.1-flash` `pricing.input_per_m_tokens`: 0.0000 → 0.3000 (models_dev only)
+- `openrouter/inclusionai/ling-3.1-flash` `pricing.output_per_m_tokens`: 0.0000 → 0.9000 (models_dev only)
 - `openrouter/meta-llama/llama-3.1-70b-instruct` `pricing.input_per_m_tokens`: 0.4000 → 0.7200 (models_dev only)
 - `openrouter/meta-llama/llama-3.1-70b-instruct` `pricing.output_per_m_tokens`: 0.4000 → 0.7200 (models_dev only)
 - `openrouter/meta-llama/llama-3.3-70b-instruct` `pricing.cache_read_per_m_tokens`: null → 0.2950 (models_dev only)
@@ -287,24 +281,18 @@ apply them manually to the model YAML if correct.
 - `openrouter/minimax/minimax-m2.5` `pricing.output_per_m_tokens`: 1.0800 → 1.2000 (models_dev only)
 - `openrouter/minimax/minimax-m2.7` `pricing.input_per_m_tokens`: 0.2100 → 0.6000 (models_dev only)
 - `openrouter/minimax/minimax-m2.7` `pricing.output_per_m_tokens`: 0.8400 → 1.8000 (models_dev only)
-- `openrouter/minimax/minimax-m3` `pricing.cache_read_per_m_tokens`: 0.0600 → 0.0500 (models_dev only)
-- `openrouter/minimax/minimax-m3` `pricing.input_per_m_tokens`: 0.3000 → 0.2300 (models_dev only)
-- `openrouter/minimax/minimax-m3` `pricing.output_per_m_tokens`: 1.2000 → 0.9600 (models_dev only)
 - `openrouter/mistralai/mistral-nemo` `pricing.input_per_m_tokens`: 0.0190 → 0.0290 (models_dev only)
 - `openrouter/mistralai/mistral-small-3.2-24b-instruct` `pricing.input_per_m_tokens`: 0.0938 → 0.0750 (models_dev only)
 - `openrouter/mistralai/mistral-small-3.2-24b-instruct` `pricing.output_per_m_tokens`: 0.2500 → 0.2000 (models_dev only)
-- `openrouter/moonshotai/kimi-k2.5` `pricing.input_per_m_tokens`: 0.4500 → 0.6000 (models_dev only)
-- `openrouter/moonshotai/kimi-k2.5` `pricing.output_per_m_tokens`: 2.2500 → 3.0000 (models_dev only)
-- `openrouter/moonshotai/kimi-k2.6` `pricing.cache_read_per_m_tokens`: 0.1600 → 0.1500 (models_dev only)
-- `openrouter/moonshotai/kimi-k2.6` `pricing.input_per_m_tokens`: 0.9500 → 0.6500 (models_dev only)
-- `openrouter/moonshotai/kimi-k2.6` `pricing.output_per_m_tokens`: 4.0000 → 3.4100 (models_dev only)
-- `openrouter/moonshotai/kimi-k2.7-code` `pricing.cache_read_per_m_tokens`: 0.1800 → 0.1200 (models_dev only)
-- `openrouter/moonshotai/kimi-k2.7-code` `pricing.input_per_m_tokens`: 0.6712 → 0.6000 (models_dev only)
-- `openrouter/moonshotai/kimi-k2.7-code` `pricing.output_per_m_tokens`: 3.3500 → 3.0000 (models_dev only)
+- `openrouter/moonshotai/kimi-k2.5` `pricing.cache_read_per_m_tokens`: 0.0700 → 0.1500 (models_dev only)
+- `openrouter/moonshotai/kimi-k2.5` `pricing.input_per_m_tokens`: 0.4500 → 0.5000 (models_dev only)
+- `openrouter/moonshotai/kimi-k2.5` `pricing.output_per_m_tokens`: 2.2500 → 2.5000 (models_dev only)
+- `openrouter/moonshotai/kimi-k2.7-code` `pricing.cache_read_per_m_tokens`: 0.1800 → 0.1500 (models_dev only)
+- `openrouter/moonshotai/kimi-k2.7-code` `pricing.input_per_m_tokens`: 0.6712 → 0.6300 (models_dev only)
+- `openrouter/moonshotai/kimi-k2.7-code` `pricing.output_per_m_tokens`: 3.3500 → 3.5000 (models_dev only)
 - `openrouter/moonshotai/kimi-k3` `pricing.cache_read_per_m_tokens`: 0.3000 → 0.1820 (models_dev only)
 - `openrouter/moonshotai/kimi-k3` `pricing.input_per_m_tokens`: 3.0000 → 0.1920 (models_dev only)
-- `openrouter/moonshotai/kimi-k3` `pricing.output_per_m_tokens`: 14.0000 → 16.0000 (models_dev only)
-- `openrouter/nex-agi/nex-n2.5-pro` `pricing.cache_read_per_m_tokens`: null → 0.0150 (models_dev only)
+- `openrouter/moonshotai/kimi-k3` `pricing.output_per_m_tokens`: 14.0000 → 15.9000 (models_dev only)
 - `openrouter/nousresearch/hermes-4-405b` `pricing.cache_read_per_m_tokens`: null → 0.2000 (models_dev only)
 - `openrouter/nvidia/nemotron-3-nano-30b-a3b` `pricing.cache_read_per_m_tokens`: 0.0300 → 0.0120 (models_dev only)
 - `openrouter/nvidia/nemotron-3-nano-30b-a3b` `pricing.input_per_m_tokens`: 0.0500 → 0.0600 (models_dev only)
@@ -312,23 +300,24 @@ apply them manually to the model YAML if correct.
 - `openrouter/nvidia/nemotron-3-super-120b-a12b` `pricing.input_per_m_tokens`: 0.0800 → 0.0750 (models_dev only)
 - `openrouter/nvidia/nemotron-3-super-120b-a12b` `pricing.output_per_m_tokens`: 0.4500 → 0.4000 (models_dev only)
 - `openrouter/nvidia/nemotron-3-ultra-550b-a55b` `pricing.output_per_m_tokens`: 2.2000 → 2.1500 (models_dev only)
-- `openrouter/nvidia/nemotron-3.5-lightning` `pricing.cache_read_per_m_tokens`: 0.0297 → 0.0400 (models_dev only)
-- `openrouter/nvidia/nemotron-3.5-lightning` `pricing.input_per_m_tokens`: 0.0595 → 0.0700 (models_dev only)
+- `openrouter/nvidia/nemotron-3.5-lightning` `pricing.output_per_m_tokens`: 0.2000 → 0.1600 (models_dev only)
 - `openrouter/openai/gpt-4.1-nano` `pricing.cache_read_per_m_tokens`: 0.0250 → 0.0300 (models_dev only)
-- `openrouter/openai/gpt-5.6-sol` `pricing.cache_read_per_m_tokens`: 0.2000 → 0.4000 (models_dev only)
-- `openrouter/openai/gpt-5.6-sol` `pricing.input_per_m_tokens`: 2.0000 → 4.0000 (models_dev only)
-- `openrouter/openai/gpt-5.6-sol` `pricing.output_per_m_tokens`: 10.0000 → 20.0000 (models_dev only)
-- `openrouter/openai/gpt-5.6-sol-pro` `pricing.cache_read_per_m_tokens`: 0.2000 → 0.4000 (models_dev only)
-- `openrouter/openai/gpt-5.6-sol-pro` `pricing.input_per_m_tokens`: 2.0000 → 4.0000 (models_dev only)
-- `openrouter/openai/gpt-5.6-sol-pro` `pricing.output_per_m_tokens`: 10.0000 → 20.0000 (models_dev only)
+- `openrouter/openai/gpt-5.6-sol` `pricing.cache_read_per_m_tokens`: 0.2000 → 0.5000 (models_dev only)
+- `openrouter/openai/gpt-5.6-sol` `pricing.input_per_m_tokens`: 2.0000 → 5.0000 (models_dev only)
+- `openrouter/openai/gpt-5.6-sol` `pricing.output_per_m_tokens`: 10.0000 → 30.0000 (models_dev only)
+- `openrouter/openai/gpt-5.6-sol-pro` `pricing.cache_read_per_m_tokens`: 0.2000 → 0.5000 (models_dev only)
+- `openrouter/openai/gpt-5.6-sol-pro` `pricing.input_per_m_tokens`: 2.0000 → 5.0000 (models_dev only)
+- `openrouter/openai/gpt-5.6-sol-pro` `pricing.output_per_m_tokens`: 10.0000 → 30.0000 (models_dev only)
 - `openrouter/openai/gpt-6.1-sol` `pricing.cache_read_per_m_tokens`: null → 0.1000 (models_dev only)
 - `openrouter/openai/gpt-6.1-sol-pro` `pricing.cache_read_per_m_tokens`: null → 0.1000 (models_dev only)
-- `openrouter/openai/gpt-oss-120b` `pricing.cache_read_per_m_tokens`: 0.0750 → 0.0500 (models_dev only)
-- `openrouter/openai/gpt-oss-120b` `pricing.input_per_m_tokens`: 0.0370 → 0.0500 (models_dev only)
-- `openrouter/openai/gpt-oss-120b` `pricing.output_per_m_tokens`: 0.1700 → 0.2500 (models_dev only)
-- `openrouter/openai/gpt-oss-20b` `pricing.cache_read_per_m_tokens`: 0.0090 → 0.0375 (models_dev only)
-- `openrouter/openai/gpt-oss-20b` `pricing.input_per_m_tokens`: 0.0180 → 0.0750 (models_dev only)
-- `openrouter/openai/gpt-oss-20b` `pricing.output_per_m_tokens`: 0.0900 → 0.3000 (models_dev only)
+- `openrouter/openai/gpt-oss-120b` `pricing.input_per_m_tokens`: 0.0370 → 0.0900 (models_dev only)
+- `openrouter/openai/gpt-oss-120b` `pricing.output_per_m_tokens`: 0.1700 → 0.3600 (models_dev only)
+- `openrouter/openai/gpt-oss-20b` `pricing.cache_read_per_m_tokens`: 0.0090 → 0.0300 (models_dev only)
+- `openrouter/openai/gpt-oss-20b` `pricing.input_per_m_tokens`: 0.0180 → 0.0300 (models_dev only)
+- `openrouter/openai/gpt-oss-20b` `pricing.output_per_m_tokens`: 0.0900 → 0.1300 (models_dev only)
+- `openrouter/openai/gpt-oss-safeguard-20b` `pricing.cache_read_per_m_tokens`: 0.0375 → 0.0900 (models_dev only)
+- `openrouter/openai/gpt-oss-safeguard-20b` `pricing.input_per_m_tokens`: 0.0750 → 0.1700 (models_dev only)
+- `openrouter/openai/gpt-oss-safeguard-20b` `pricing.output_per_m_tokens`: 0.3000 → 0.3600 (models_dev only)
 - `openrouter/qwen/qwen3-235b-a22b-2507` `pricing.cache_read_per_m_tokens`: 0.0175 → 0.0500 (models_dev only)
 - `openrouter/qwen/qwen3-235b-a22b-2507` `pricing.input_per_m_tokens`: 0.0875 → 0.1400 (models_dev only)
 - `openrouter/qwen/qwen3-235b-a22b-2507` `pricing.output_per_m_tokens`: 0.3500 → 0.8000 (models_dev only)
@@ -347,17 +336,20 @@ apply them manually to the model YAML if correct.
 - `openrouter/qwen/qwen3.5-9b` `pricing.cache_read_per_m_tokens`: null → 0.0765 (models_dev only)
 - `openrouter/qwen/qwen3.5-9b` `pricing.input_per_m_tokens`: 0.1000 → 0.0850 (models_dev only)
 - `openrouter/qwen/qwen3.5-9b` `pricing.output_per_m_tokens`: 0.1500 → 0.1250 (models_dev only)
-- `openrouter/qwen/qwen3.6-35b-a3b` `pricing.cache_read_per_m_tokens`: 0.0500 → 0.0350 (models_dev only)
-- `openrouter/qwen/qwen3.6-35b-a3b` `pricing.input_per_m_tokens`: 0.1500 → 0.1000 (models_dev only)
-- `openrouter/qwen/qwen3.6-35b-a3b` `pricing.output_per_m_tokens`: 1.0000 → 0.8900 (models_dev only)
+- `openrouter/qwen/qwen3.6-27b` `pricing.cache_read_per_m_tokens`: 0.0300 → 0.0250 (models_dev only)
+- `openrouter/qwen/qwen3.6-27b` `pricing.input_per_m_tokens`: 0.3200 → 0.2500 (models_dev only)
+- `openrouter/qwen/qwen3.6-27b` `pricing.output_per_m_tokens`: 3.2000 → 2.4300 (models_dev only)
+- `openrouter/qwen/qwen3.6-35b-a3b` `pricing.cache_read_per_m_tokens`: 0.0500 → 0.1000 (models_dev only)
+- `openrouter/qwen/qwen3.6-35b-a3b` `pricing.input_per_m_tokens`: 0.1500 → 0.1110 (models_dev only)
+- `openrouter/qwen/qwen3.6-35b-a3b` `pricing.output_per_m_tokens`: 1.0000 → 0.8350 (models_dev only)
 - `openrouter/qwen/qwen3.8-27b` `pricing.cache_read_per_m_tokens`: 0.0850 → 0.0590 (models_dev only)
 - `openrouter/qwen/qwen3.8-27b` `pricing.input_per_m_tokens`: 0.4250 → 0.0600 (models_dev only)
 - `openrouter/qwen/qwen3.8-27b` `pricing.output_per_m_tokens`: 2.5500 → 1.9600 (models_dev only)
+- `openrouter/sakana/sakana-namazu` `pricing.cache_read_per_m_tokens`: 0.1500 → 0.3000 (models_dev only)
+- `openrouter/sakana/sakana-namazu` `pricing.input_per_m_tokens`: 0.9500 → 1.9000 (models_dev only)
+- `openrouter/sakana/sakana-namazu` `pricing.output_per_m_tokens`: 4.0000 → 6.0000 (models_dev only)
 - `openrouter/thinkingmachines/inkling` `pricing.cache_read_per_m_tokens`: 0.1600 → 0.1700 (models_dev only)
 - `openrouter/thinkingmachines/inkling` `pricing.input_per_m_tokens`: 0.9500 → 1.0000 (models_dev only)
-- `openrouter/undi95/remm-slerp-l2-13b` `pricing.cache_read_per_m_tokens`: null → 0.2000 (models_dev only)
-- `openrouter/undi95/remm-slerp-l2-13b` `pricing.input_per_m_tokens`: 0.3500 → 0.3000 (models_dev only)
-- `openrouter/undi95/remm-slerp-l2-13b` `pricing.output_per_m_tokens`: 0.6500 → 0.5000 (models_dev only)
 - `openrouter/upstage/solar-pro4` `pricing.cache_read_per_m_tokens`: 0.0180 → 0.0300 (models_dev only)
 - `openrouter/upstage/solar-pro4` `pricing.input_per_m_tokens`: 0.0900 → 0.1500 (models_dev only)
 - `openrouter/upstage/solar-pro4` `pricing.output_per_m_tokens`: 0.3600 → 0.6000 (models_dev only)
@@ -375,12 +367,12 @@ apply them manually to the model YAML if correct.
 - `openrouter/z-ai/glm-5` `pricing.output_per_m_tokens`: 1.9200 → 3.2000 (models_dev only)
 - `openrouter/z-ai/glm-5.2` `pricing.cache_read_per_m_tokens`: 0.1206 → 0.0060 (models_dev only)
 - `openrouter/z-ai/glm-5.2` `pricing.input_per_m_tokens`: 0.6496 → 0.0070 (models_dev only)
-- `openrouter/z-ai/glm-5.2` `pricing.output_per_m_tokens`: 2.0416 → 6.8000 (models_dev only)
+- `openrouter/z-ai/glm-5.2` `pricing.output_per_m_tokens`: 2.0416 → 5.8000 (models_dev only)
 - `openrouter/z-ai/glm-5.3` `pricing.cache_read_per_m_tokens`: 0.1690 → 0.0689 (models_dev only)
-- `openrouter/z-ai/glm-5.3` `pricing.input_per_m_tokens`: 0.9100 → 0.0699 (models_dev only)
+- `openrouter/z-ai/glm-5.3` `pricing.input_per_m_tokens`: 0.9100 → 0.0697 (models_dev only)
 - `openrouter/z-ai/glm-5.3` `pricing.output_per_m_tokens`: 2.8600 → 1.4000 (models_dev only)
 - `openrouter/z-ai/glm-5.3-flash` `pricing.input_per_m_tokens`: 0.1500 → 0.0356 (models_dev only)
-- `openrouter/z-ai/glm-5.3-flash` `pricing.output_per_m_tokens`: 0.5000 → 0.0815 (models_dev only)
+- `openrouter/z-ai/glm-5.3-flash` `pricing.output_per_m_tokens`: 0.5000 → 0.0784 (models_dev only)
 - `openrouter/z-ai/glm-5.3-flashx` `pricing.cache_read_per_m_tokens`: 0.0900 → 0.0750 (models_dev only)
 - `openrouter/z-ai/glm-5.3-prime` `pricing.cache_read_per_m_tokens`: 0.5600 → 0.3360 (models_dev only)
 - `openrouter/z-ai/glm-5.3-prime` `pricing.input_per_m_tokens`: 2.8000 → 1.6800 (models_dev only)
@@ -393,12 +385,12 @@ apply them manually to the model YAML if correct.
 - `openrouter/~anthropic/claude-haiku-latest` `pricing.output_per_m_tokens`: 5.0000 → 0.5000 (models_dev only)
 - `openrouter/~anthropic/claude-sonnet-latest` `pricing.cache_read_per_m_tokens`: 0.2000 → 0.1000 (models_dev only)
 - `openrouter/~deepseek/deepseek-v4-flash-latest` `pricing.cache_read_per_m_tokens`: 0.0160 → 0.0350 (models_dev only)
-- `openrouter/~deepseek/deepseek-v4-flash-latest` `pricing.input_per_m_tokens`: 0.0400 → 0.0456 (models_dev only)
+- `openrouter/~deepseek/deepseek-v4-flash-latest` `pricing.input_per_m_tokens`: 0.0400 → 0.0458 (models_dev only)
 - `openrouter/~deepseek/deepseek-v4-flash-latest` `pricing.output_per_m_tokens`: 0.1600 → 0.2700 (models_dev only)
 - `openrouter/~google/gemini-flash-latest` `pricing.input_per_m_tokens`: 0.7500 → 1.5000 (models_dev only)
 - `openrouter/~google/gemini-flash-latest` `pricing.output_per_m_tokens`: 3.7500 → 7.5000 (models_dev only)
-- `openrouter/~google/gemini-pro-latest` `pricing.cache_read_per_m_tokens`: 0.2000 → 0.1000 (models_dev only)
-- `openrouter/~google/gemini-pro-latest` `pricing.output_per_m_tokens`: 12.0000 → 10.0000 (models_dev only)
+- `openrouter/~google/gemini-pro-latest` `pricing.input_per_m_tokens`: 2.0000 → 4.0000 (models_dev only)
+- `openrouter/~google/gemini-pro-latest` `pricing.output_per_m_tokens`: 12.0000 → 20.0000 (models_dev only)
 - `openrouter/~moonshotai/kimi-latest` `pricing.cache_read_per_m_tokens`: 0.3000 → 0.1400 (models_dev only)
 - `openrouter/~moonshotai/kimi-latest` `pricing.input_per_m_tokens`: 1.7000 → 0.1453 (models_dev only)
 - `openrouter/~moonshotai/kimi-latest` `pricing.output_per_m_tokens`: 8.5000 → 12.2894 (models_dev only)
@@ -411,7 +403,7 @@ apply them manually to the model YAML if correct.
 - `openrouter/~openai/gpt-terra-latest` `pricing.output_per_m_tokens`: 12.0000 → 5.0000 (models_dev only)
 - `openrouter/~z-ai/glm-flash-latest` `pricing.cache_read_per_m_tokens`: null → 0.0300 (models_dev only)
 - `openrouter/~z-ai/glm-flash-latest` `pricing.input_per_m_tokens`: null → 0.0356 (models_dev only)
-- `openrouter/~z-ai/glm-flash-latest` `pricing.output_per_m_tokens`: 0.5000 → 0.0815 (models_dev only)
+- `openrouter/~z-ai/glm-flash-latest` `pricing.output_per_m_tokens`: 0.5000 → 0.0784 (models_dev only)
 - `perplexity/anthropic/claude-haiku-4-5` `pricing.cache_read_per_m_tokens`: null → 0.1000 (litellm only)
 - `perplexity/anthropic/claude-haiku-4-5` `pricing.input_per_m_tokens`: null → 1.0000 (litellm only)
 - `perplexity/anthropic/claude-haiku-4-5` `pricing.output_per_m_tokens`: null → 5.0000 (litellm only)
@@ -569,7 +561,7 @@ apply them manually to the model YAML if correct.
 - `zai/glm-5-turbo` `pricing.input_per_m_tokens`: null → 1.2000 (models_dev only)
 - `zai/glm-5-turbo` `pricing.output_per_m_tokens`: null → 4.0000 (models_dev only)
 
-## Conflicting price diffs (37)
+## Conflicting price diffs (35)
 
 - `azure/gpt-4-turbo` `pricing.input_per_m_tokens`: catalog=10.0000, sources=litellm=11.0000, models_dev=10.0000
 - `azure/gpt-4-turbo` `pricing.output_per_m_tokens`: catalog=30.0000, sources=litellm=33.0000, models_dev=30.0000
@@ -579,32 +571,30 @@ apply them manually to the model YAML if correct.
 - `deepinfra/Qwen/Qwen3.8-27B` `pricing.cache_read_per_m_tokens`: catalog=0.0400, sources=litellm=0.0400, models_dev=0.0375
 - `deepinfra/Qwen/Qwen3.8-27B` `pricing.input_per_m_tokens`: catalog=0.4000, sources=litellm=0.4000, models_dev=0.1500
 - `deepinfra/Qwen/Qwen3.8-27B` `pricing.output_per_m_tokens`: catalog=3.0000, sources=litellm=3.0000, models_dev=1.8750
+- `deepinfra/nvidia/NVIDIA-Nemotron-3.5-Lightning` `pricing.cache_read_per_m_tokens`: catalog=null, sources=litellm=0.0400, models_dev=0.0300
 - `deepinfra/zai-org/GLM-5.2` `pricing.cache_read_per_m_tokens`: catalog=0.1400, sources=litellm=0.1400, models_dev=0.1050
 - `deepinfra/zai-org/GLM-5.2` `pricing.input_per_m_tokens`: catalog=0.7500, sources=litellm=0.7500, models_dev=0.5625
 - `deepinfra/zai-org/GLM-5.2` `pricing.output_per_m_tokens`: catalog=2.4000, sources=litellm=2.4000, models_dev=1.8000
-- `deepinfra/zai-org/GLM-5.3-Flash` `pricing.cache_read_per_m_tokens`: catalog=0.0300, sources=litellm=0.0300, models_dev=0.0180
-- `deepinfra/zai-org/GLM-5.3-Flash` `pricing.input_per_m_tokens`: catalog=0.1500, sources=litellm=0.1500, models_dev=0.0900
-- `deepinfra/zai-org/GLM-5.3-Flash` `pricing.output_per_m_tokens`: catalog=0.5000, sources=litellm=0.5000, models_dev=0.3000
-- `deepseek/deepseek-chat` `pricing.input_per_m_tokens`: catalog=0.2800, sources=litellm=0.2800, openrouter=0.2574
-- `deepseek/deepseek-chat` `pricing.output_per_m_tokens`: catalog=0.4200, sources=litellm=0.4200, openrouter=1.0287
-- `deepseek/deepseek-v3.2` `pricing.input_per_m_tokens`: catalog=0.2800, sources=litellm=0.2800, openrouter=0.2600
-- `deepseek/deepseek-v3.2` `pricing.output_per_m_tokens`: catalog=0.4000, sources=litellm=0.4000, openrouter=0.3800
+- `deepseek/deepseek-chat` `pricing.input_per_m_tokens`: catalog=0.2800, sources=litellm=0.2800, openrouter=0.3200
+- `deepseek/deepseek-chat` `pricing.output_per_m_tokens`: catalog=0.4200, sources=litellm=0.4200, openrouter=0.8900
+- `deepseek/deepseek-v3.2` `pricing.output_per_m_tokens`: catalog=0.4000, sources=litellm=0.4000, openrouter=0.4200
 - `deepseek/deepseek-v4-flash` `pricing.cache_read_per_m_tokens`: catalog=0.0028, sources=litellm=0.0060, models_dev=0.0030
 - `deepseek/deepseek-v4-flash` `pricing.input_per_m_tokens`: catalog=0.1400, sources=litellm=0.3000, models_dev=0.1500, openrouter=0.0900
 - `deepseek/deepseek-v4-flash` `pricing.output_per_m_tokens`: catalog=0.2800, sources=litellm=1.2000, models_dev=0.6000, openrouter=0.1800
 - `deepseek/deepseek-v4-pro` `pricing.cache_read_per_m_tokens`: catalog=0.0036, sources=litellm=0.0440, models_dev=0.0220
-- `deepseek/deepseek-v4-pro` `pricing.input_per_m_tokens`: catalog=0.4350, sources=litellm=1.3200, models_dev=0.6600, openrouter=0.7471
-- `deepseek/deepseek-v4-pro` `pricing.output_per_m_tokens`: catalog=0.8700, sources=litellm=3.9600, models_dev=1.9800, openrouter=1.5063
+- `deepseek/deepseek-v4-pro` `pricing.input_per_m_tokens`: catalog=0.4350, sources=litellm=1.3200, models_dev=0.6600, openrouter=0.7268
+- `deepseek/deepseek-v4-pro` `pricing.output_per_m_tokens`: catalog=0.8700, sources=litellm=3.9600, models_dev=1.9800, openrouter=1.5146
+- `groq/openai/gpt-oss-120b` `pricing.cache_read_per_m_tokens`: catalog=0.0750, sources=litellm=0.1650, models_dev=0.1700
 - `morph/morph-glm53-744b` `pricing.cache_read_per_m_tokens`: catalog=0.1955, sources=litellm=0.1955, models_dev=0.3120
 - `morph/morph-glm53-744b` `pricing.input_per_m_tokens`: catalog=1.1900, sources=litellm=1.1900, models_dev=1.6800
 - `morph/morph-glm53-744b` `pricing.output_per_m_tokens`: catalog=6.0000, sources=litellm=6.0000, models_dev=5.2800
 - `morph/morph-glm53flash` `pricing.cache_read_per_m_tokens`: catalog=0.0400, sources=litellm=0.0400, models_dev=0.0360
 - `morph/morph-glm53flash` `pricing.input_per_m_tokens`: catalog=0.2000, sources=litellm=0.2000, models_dev=0.1800
 - `morph/morph-glm53flash` `pricing.output_per_m_tokens`: catalog=0.7000, sources=litellm=0.7000, models_dev=0.6000
-- `openrouter/deepseek/deepseek-v4-pro` `pricing.input_per_m_tokens`: catalog=null, sources=litellm=0.9000, models_dev=0.8882
-- `openrouter/deepseek/deepseek-v4-pro` `pricing.output_per_m_tokens`: catalog=1.5000, sources=litellm=1.5000, models_dev=1.5069
+- `openrouter/deepseek/deepseek-v4-pro` `pricing.cache_read_per_m_tokens`: catalog=0.2000, sources=litellm=0.2000, models_dev=0.2100
+- `openrouter/deepseek/deepseek-v4-pro` `pricing.input_per_m_tokens`: catalog=null, sources=litellm=0.9000, models_dev=0.7471
+- `openrouter/deepseek/deepseek-v4-pro` `pricing.output_per_m_tokens`: catalog=1.5000, sources=litellm=1.5000, models_dev=1.5146
 - `ovhcloud/gpt-oss-120b` `pricing.input_per_m_tokens`: catalog=0.0800, sources=litellm=0.0800, models_dev=0.0900
 - `ovhcloud/gpt-oss-120b` `pricing.output_per_m_tokens`: catalog=0.4000, sources=litellm=0.4000, models_dev=0.4700
 - `ovhcloud/gpt-oss-20b` `pricing.input_per_m_tokens`: catalog=0.0400, sources=litellm=0.0400, models_dev=0.0500
 - `ovhcloud/gpt-oss-20b` `pricing.output_per_m_tokens`: catalog=0.1500, sources=litellm=0.1500, models_dev=0.1800
-- `wandb/deepseek-ai/DeepSeek-V4.1-Flash` `pricing.output_per_m_tokens`: catalog=0.6500, sources=litellm=0.6500, models_dev=0.5900
