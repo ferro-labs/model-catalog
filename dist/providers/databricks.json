@@ -756,8 +756,8 @@
     "max_output_tokens": 0,
     "pricing": {
       "input_per_m_tokens": 1.4,
-      "output_per_m_tokens": null,
-      "cache_read_per_m_tokens": null,
+      "output_per_m_tokens": 4.399990000000001,
+      "cache_read_per_m_tokens": 0.25998,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -788,8 +788,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-11-30",
-    "tier": "standard"
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "e51ebef7197680073387d3a78ff78b4106ef67c005110d479059ea3e086a61fd",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "databricks/databricks-gpt-5": {
     "provider": "databricks",
@@ -963,7 +973,7 @@
     "pricing": {
       "input_per_m_tokens": 1.75,
       "output_per_m_tokens": 14.0,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.175,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -994,8 +1004,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-11-30",
-    "tier": "standard"
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "b6c9a56585237b0333d396658985c34a14899838c3f51edb92af0f2d0ecf053a",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "databricks/databricks-gpt-5-mini": {
     "provider": "databricks",
