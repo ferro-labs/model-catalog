@@ -1,10 +1,10 @@
 {
-  "version": "v2026.12.07",
+  "version": "v2026.12.08",
   "schema_version": 2,
-  "generated_at": "2026-12-07T18:51:10Z",
+  "generated_at": "2026-12-08T03:55:28Z",
   "catalog_sha256": "487c8d022fe48aee19a5ec0192c1df6b36c1112c901b1bb098b652394c96baa1",
   "catalog_url": "/v1/487c8d022fe48aee19a5ec0192c1df6b36c1112c901b1bb098b652394c96baa1.json",
-  "git_sha": "0167af940bfb85cc3c381679ffcd3cb75339779b",
+  "git_sha": "429ad9aa150de9a1d67afa1cb8124426f47225c7",
   "providers": [
     {
       "id": "ai21",
