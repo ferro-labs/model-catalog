@@ -1,10 +1,10 @@
 {
-  "version": "v2026.12.08",
+  "version": "v2026.12.15",
   "schema_version": 2,
-  "generated_at": "2026-12-08T03:55:28Z",
-  "catalog_sha256": "487c8d022fe48aee19a5ec0192c1df6b36c1112c901b1bb098b652394c96baa1",
-  "catalog_url": "/v1/487c8d022fe48aee19a5ec0192c1df6b36c1112c901b1bb098b652394c96baa1.json",
-  "git_sha": "429ad9aa150de9a1d67afa1cb8124426f47225c7",
+  "generated_at": "2026-12-15T01:03:27Z",
+  "catalog_sha256": "ff557bc55a76a13c2bb66a4e24e777fe920c028e6ca7179ccc14c108b95b6302",
+  "catalog_url": "/v1/ff557bc55a76a13c2bb66a4e24e777fe920c028e6ca7179ccc14c108b95b6302.json",
+  "git_sha": "6aa7e6d299ae6c635c8dc05df2fc650b8ea1809f",
   "providers": [
     {
       "id": "ai21",
@@ -171,9 +171,9 @@
     },
     {
       "id": "databricks",
-      "model_count": 32,
-      "sha256": "a450def7d6d8844502614cb5770a80d153505cd2b3a63c0d040a5c264241bc97",
-      "url": "/v1/providers/databricks/a450def7d6d8844502614cb5770a80d153505cd2b3a63c0d040a5c264241bc97.json",
+      "model_count": 33,
+      "sha256": "05b45c7361c974e509fad99716fb2995a0310b8fb66f3ae6cfb06529451e295a",
+      "url": "/v1/providers/databricks/05b45c7361c974e509fad99716fb2995a0310b8fb66f3ae6cfb06529451e295a.json",
       "display_name": "Databricks",
       "category": "cloud",
       "description": "Foundation Model APIs on Databricks",
@@ -409,8 +409,8 @@
     {
       "id": "mistral",
       "model_count": 59,
-      "sha256": "b88584cbc4be380703355afd00fe68002b56591b691f73cbe872702967fa5a96",
-      "url": "/v1/providers/mistral/b88584cbc4be380703355afd00fe68002b56591b691f73cbe872702967fa5a96.json",
+      "sha256": "033a699e62bde2267ff526e05bec5605b484fe7781d716c905674914b089bf5d",
+      "url": "/v1/providers/mistral/033a699e62bde2267ff526e05bec5605b484fe7781d716c905674914b089bf5d.json",
       "display_name": "Mistral AI",
       "logo_url": "https://mistral.ai/favicon.svg",
       "category": "frontier",
@@ -491,8 +491,8 @@
     {
       "id": "oci",
       "model_count": 17,
-      "sha256": "504a3b722551868f8e170328c2643128c6ab07f920362cb5ca274cd009c4ac93",
-      "url": "/v1/providers/oci/504a3b722551868f8e170328c2643128c6ab07f920362cb5ca274cd009c4ac93.json",
+      "sha256": "6b2eec843a15a3fb3d8c46bc8e1f7715d036f81ab6bf5016c3d73decec618713",
+      "url": "/v1/providers/oci/6b2eec843a15a3fb3d8c46bc8e1f7715d036f81ab6bf5016c3d73decec618713.json",
       "display_name": "Oracle Cloud AI",
       "category": "cloud",
       "description": "AI services on Oracle Cloud Infrastructure",
@@ -521,9 +521,9 @@
     },
     {
       "id": "openai",
-      "model_count": 183,
-      "sha256": "34cb5e6b1ea478d2d96e3f8b878dfbdebf8a29a71713a25231a74cb783b7745a",
-      "url": "/v1/providers/openai/34cb5e6b1ea478d2d96e3f8b878dfbdebf8a29a71713a25231a74cb783b7745a.json",
+      "model_count": 184,
+      "sha256": "0088f6ca96f03fe6407fd76290e6064f1e958cf6d4eabf0699883b67a4095644",
+      "url": "/v1/providers/openai/0088f6ca96f03fe6407fd76290e6064f1e958cf6d4eabf0699883b67a4095644.json",
       "display_name": "OpenAI",
       "logo_url": "https://cdn.openai.com/API/logo-assets/openai-logomark.svg",
       "category": "frontier",
@@ -847,9 +847,9 @@
     },
     {
       "id": "zai",
-      "model_count": 17,
-      "sha256": "28494f95fa27730d43a7df5a26c1f3a6df89f53f6e7fc3e9877188cb4fc566dc",
-      "url": "/v1/providers/zai/28494f95fa27730d43a7df5a26c1f3a6df89f53f6e7fc3e9877188cb4fc566dc.json",
+      "model_count": 18,
+      "sha256": "76ec2b812b76ddc4b315f26bc2a99a8adfe9df48e3d29a6aaa4cefb7a0f798f9",
+      "url": "/v1/providers/zai/76ec2b812b76ddc4b315f26bc2a99a8adfe9df48e3d29a6aaa4cefb7a0f798f9.json",
       "display_name": "Zai",
       "category": "specialized",
       "description": "Specialized AI model inference",
@@ -857,7 +857,7 @@
     }
   ],
   "stats": {
-    "total_models": 3007,
+    "total_models": 3010,
     "total_providers": 83
   }
 }

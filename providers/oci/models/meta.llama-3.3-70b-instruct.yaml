@@ -45,3 +45,10 @@ sources:
         snapshot_sha256: 3f523ccc9be7d00b8c05750b6de431cb22486449887c15a9bc07f5aa8e286aec
         snapshot_branch: snapshots
         confidence: high
+    context:
+        url: "https://models.dev/api.json"
+        verified_at: "2026-12-15"
+        verified_by: scraper-models_dev
+        snapshot_sha256: 269d9a575cbd669a4b452745825a4c83760f3093a1d20d91eb3fd024d4777325
+        snapshot_branch: snapshots
+        confidence: medium
