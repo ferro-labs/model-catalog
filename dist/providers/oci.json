@@ -320,6 +320,14 @@
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "3f523ccc9be7d00b8c05750b6de431cb22486449887c15a9bc07f5aa8e286aec",
         "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "269d9a575cbd669a4b452745825a4c83760f3093a1d20d91eb3fd024d4777325",
+        "snapshot_branch": "snapshots"
       }
     }
   },
@@ -374,6 +382,14 @@
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "84f0e4eaa991d688290513f24544da43a1ade7bf093872e25f056c260055271d",
         "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "502cb8a5d6dc26f3d84860bce6531d5b7ef7c89758c7e6dae63f7d6bca70fa0a",
+        "snapshot_branch": "snapshots"
       }
     }
   },
@@ -427,6 +443,14 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "d3661eb63f9a8f277127e1432372279b4218c3a35c23bbe34fb71c5d102fd700",
+        "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "6e8450c680fcf5bb6fe70775194ae8377a35e470c9e97c2b21902ab672fbdef1",
         "snapshot_branch": "snapshots"
       }
     }
