@@ -1,0 +1,1 @@
+{"provider":"oci","model_id":"meta.llama-4-maverick-17b-128e-instruct-fp8","source_url":"https://models.dev/api.json","context_window":512000,"max_output_tokens":4000}
