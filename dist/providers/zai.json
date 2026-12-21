@@ -871,7 +871,7 @@
     "pricing": {
       "input_per_m_tokens": 1.4,
       "output_per_m_tokens": 4.4,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.26,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -902,8 +902,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-12-15",
-    "tier": "standard"
+    "updated_at": "2026-12-21",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-21",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "677c3145a227fcc34ab8f29d902864f6f9f8ad3e9c21c8c9124143337c72504a",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "zai/glm-5v-turbo": {
     "provider": "zai",
