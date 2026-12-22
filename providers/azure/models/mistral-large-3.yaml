@@ -34,3 +34,11 @@ lifecycle:
     successor: null
 source: https://azure.microsoft.com/en-us/blog/introducing-mistral-large-3-in-microsoft-foundry-open-capable-and-ready-for-production-workloads/
 tier: flagship
+sources:
+    pricing:
+        url: "https://models.dev/api.json"
+        verified_at: "2026-12-21"
+        verified_by: scraper-models_dev
+        snapshot_sha256: 98de70a11fe4797da50617790dcbafd0e6982b30a763f13f1d4e4ec8c2611e70
+        snapshot_branch: snapshots
+        confidence: medium

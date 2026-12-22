@@ -1321,6 +1321,94 @@
       }
     }
   },
+  "mistral/mistral-5-flash": {
+    "provider": "mistral",
+    "model_id": "mistral-5-flash",
+    "display_name": "mistral-5-flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.21,
+      "output_per_m_tokens": 0.6,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-21",
+    "tier": "standard"
+  },
+  "mistral/mistral-5-nano": {
+    "provider": "mistral",
+    "model_id": "mistral-5-nano",
+    "display_name": "mistral-5-nano",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.105,
+      "output_per_m_tokens": 0.3,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-21",
+    "tier": "standard"
+  },
   "mistral/mistral-embed": {
     "provider": "mistral",
     "model_id": "mistral-embed",
@@ -2909,7 +2997,7 @@
     "pricing": {
       "input_per_m_tokens": 0.09999999999999999,
       "output_per_m_tokens": 0.3,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.01,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -2940,15 +3028,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-21",
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://models.dev/api.json",
-        "verified_at": "2026-12-15",
-        "confidence": "medium",
-        "verified_by": "scraper-models_dev",
-        "snapshot_sha256": "91b25feba6e5410516f019bbb8afc03521360ee771493431aebe4cd2b7e17492",
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-21",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "f99c7367714e6480853b8729f8c72653ef676b8f9f55d3730084d7c333a584ed",
         "snapshot_branch": "snapshots"
       }
     }
@@ -2963,7 +3051,7 @@
     "pricing": {
       "input_per_m_tokens": 0.09999999999999999,
       "output_per_m_tokens": 0.3,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.01,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -2994,15 +3082,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-21",
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://models.dev/api.json",
-        "verified_at": "2026-12-15",
-        "confidence": "medium",
-        "verified_by": "scraper-models_dev",
-        "snapshot_sha256": "53595454ad08422fb9fa795e1cfc57c357471b9b46148ff2e65e7db0ba3f13f9",
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-21",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "c2748c77acce5b41b2cba4a90528298b7de6eb55c95b47419ca77170a7900734",
         "snapshot_branch": "snapshots"
       }
     }

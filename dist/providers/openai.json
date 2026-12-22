@@ -6721,6 +6721,50 @@
       }
     }
   },
+  "openai/gpt-6-luna-healthcare": {
+    "provider": "openai",
+    "model_id": "gpt-6-luna-healthcare",
+    "display_name": "gpt-6-luna-healthcare",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": null,
+      "output_per_m_tokens": 0.5,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-21",
+    "tier": "standard"
+  },
   "openai/gpt-6-sol": {
     "provider": "openai",
     "model_id": "gpt-6-sol",
@@ -6936,6 +6980,50 @@
         "snapshot_branch": "snapshots"
       }
     }
+  },
+  "openai/gpt-6.1-terra-healthcare": {
+    "provider": "openai",
+    "model_id": "gpt-6.1-terra-healthcare",
+    "display_name": "gpt-6.1-terra-healthcare",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.0,
+      "output_per_m_tokens": 5.0,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-21",
+    "tier": "standard"
   },
   "openai/gpt-6.2-astra": {
     "provider": "openai",
@@ -7163,7 +7251,7 @@
     "pricing": {
       "input_per_m_tokens": 8.0,
       "output_per_m_tokens": 40.0,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.39999999999999997,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -7194,18 +7282,62 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev+openrouter",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-21",
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://openrouter.ai/api/v1/models",
-        "verified_at": "2026-12-15",
-        "confidence": "medium",
-        "verified_by": "scraper-openrouter",
-        "snapshot_sha256": "6a3dff4d4ec5cddaa4346e240ba38e6055fad23e9caa4a6082d5729f43e3e719",
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-21",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "b48611132e72d8e88ffd8237e09da0f98aec8292b63f6aae981a945a883f78b8",
         "snapshot_branch": "snapshots"
       }
     }
+  },
+  "openai/gpt-6.3-astra-healthcare": {
+    "provider": "openai",
+    "model_id": "gpt-6.3-astra-healthcare",
+    "display_name": "gpt-6.3-astra-healthcare",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-21",
+    "tier": "standard"
   },
   "openai/gpt-audio": {
     "provider": "openai",

@@ -8937,6 +8937,50 @@
       }
     }
   },
+  "azure/gpt-6.3-astra": {
+    "provider": "azure",
+    "model_id": "gpt-6.3-astra",
+    "display_name": "gpt-6.3-astra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-21",
+    "tier": "standard"
+  },
   "azure/gpt-audio-1.5-2026-02-23": {
     "provider": "azure",
     "model_id": "gpt-audio-1.5-2026-02-23",
@@ -10604,11 +10648,11 @@
     "tier": "flagship",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-21",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "6d2c650b9c137906cd1001d8bb70ced16f6b6b7cf137bb7dd800398feea5723e",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "98de70a11fe4797da50617790dcbafd0e6982b30a763f13f1d4e4ec8c2611e70",
         "snapshot_branch": "snapshots"
       }
     }
