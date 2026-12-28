@@ -8947,7 +8947,7 @@
     "pricing": {
       "input_per_m_tokens": 8.0,
       "output_per_m_tokens": 40.0,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.39999999999999997,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -8978,8 +8978,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-12-21",
-    "tier": "standard"
+    "updated_at": "2026-12-28",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-28",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "ec8ed3b3450b83fb0222dd386b6056964404e9e1dead24cc73e63e2520eb9317",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "azure/gpt-audio-1.5-2026-02-23": {
     "provider": "azure",

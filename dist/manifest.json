@@ -1,10 +1,10 @@
 {
-  "version": "v2026.12.22",
+  "version": "v2026.12.28",
   "schema_version": 2,
-  "generated_at": "2026-12-22T14:15:09Z",
-  "catalog_sha256": "c22f12fbb167db2345769ee6da4ffd0768f251f938d84ca017782366732a84ed",
-  "catalog_url": "/v1/c22f12fbb167db2345769ee6da4ffd0768f251f938d84ca017782366732a84ed.json",
-  "git_sha": "8cc55dffe2cc7822d8d3f273249a6ca0d91a22cc",
+  "generated_at": "2026-12-28T15:57:11Z",
+  "catalog_sha256": "7e5e946f7fd5d9ebd7f9a82724dd7defea23a81d1c5a4afd0042f03e994739e0",
+  "catalog_url": "/v1/7e5e946f7fd5d9ebd7f9a82724dd7defea23a81d1c5a4afd0042f03e994739e0.json",
+  "git_sha": "bee6e173e858e3c15df8b2351d046f86293f4f1e",
   "providers": [
     {
       "id": "ai21",
@@ -48,9 +48,9 @@
     },
     {
       "id": "anthropic",
-      "model_count": 36,
-      "sha256": "c39ec0ecdf08d7dc9d23c1305f46f42624d12725145c8a70942d08a27e942c5e",
-      "url": "/v1/providers/anthropic/c39ec0ecdf08d7dc9d23c1305f46f42624d12725145c8a70942d08a27e942c5e.json",
+      "model_count": 38,
+      "sha256": "778e4c489a57641520f6fdbad4efc38003329c9f7ad9ba921e784b00ad5df0ee",
+      "url": "/v1/providers/anthropic/778e4c489a57641520f6fdbad4efc38003329c9f7ad9ba921e784b00ad5df0ee.json",
       "display_name": "Anthropic",
       "logo_url": "https://anthropic.com/favicon.svg",
       "category": "frontier",
@@ -90,8 +90,8 @@
     {
       "id": "azure",
       "model_count": 250,
-      "sha256": "30a2d3249b2f99333fbd5c0742ef9f1711e0481200e1224665e8fb9fd693f81d",
-      "url": "/v1/providers/azure/30a2d3249b2f99333fbd5c0742ef9f1711e0481200e1224665e8fb9fd693f81d.json",
+      "sha256": "498b403567d20809ab083bf2d0211b04220c7cf4cdc7c9ffc3b230e67a8e7777",
+      "url": "/v1/providers/azure/498b403567d20809ab083bf2d0211b04220c7cf4cdc7c9ffc3b230e67a8e7777.json",
       "display_name": "Azure OpenAI",
       "category": "cloud",
       "description": "OpenAI models via Microsoft Azure",
@@ -409,8 +409,8 @@
     {
       "id": "mistral",
       "model_count": 61,
-      "sha256": "0f4352e17da166a88b4f061a4dfae5cae377f22972ce41f9c6ff3edb1dcddcb2",
-      "url": "/v1/providers/mistral/0f4352e17da166a88b4f061a4dfae5cae377f22972ce41f9c6ff3edb1dcddcb2.json",
+      "sha256": "352b4552a9a203d558817870122d9defaf5e16d47ef447d3af795c1fa391cd18",
+      "url": "/v1/providers/mistral/352b4552a9a203d558817870122d9defaf5e16d47ef447d3af795c1fa391cd18.json",
       "display_name": "Mistral AI",
       "logo_url": "https://mistral.ai/favicon.svg",
       "category": "frontier",
@@ -521,9 +521,9 @@
     },
     {
       "id": "openai",
-      "model_count": 187,
-      "sha256": "555cd7abad39179a5c616e0756868408a97b3ecdd26a1c9041c3757de14e39d1",
-      "url": "/v1/providers/openai/555cd7abad39179a5c616e0756868408a97b3ecdd26a1c9041c3757de14e39d1.json",
+      "model_count": 188,
+      "sha256": "02da3f09923de73772f15d14ea641f06cd3810e8f2fae65acef6d9ef0aa84f64",
+      "url": "/v1/providers/openai/02da3f09923de73772f15d14ea641f06cd3810e8f2fae65acef6d9ef0aa84f64.json",
       "display_name": "OpenAI",
       "logo_url": "https://cdn.openai.com/API/logo-assets/openai-logomark.svg",
       "category": "frontier",
@@ -817,8 +817,8 @@
     {
       "id": "wandb",
       "model_count": 42,
-      "sha256": "fba188bd1afd3a40e03004659ea58c0ec5bf7b384e04e74cb7b6d1bca18048ee",
-      "url": "/v1/providers/wandb/fba188bd1afd3a40e03004659ea58c0ec5bf7b384e04e74cb7b6d1bca18048ee.json",
+      "sha256": "a4a046a826e2f6ab1f2f544b274b8cb3feeda3ef7edec2cbecd35c029a3e3e01",
+      "url": "/v1/providers/wandb/a4a046a826e2f6ab1f2f544b274b8cb3feeda3ef7edec2cbecd35c029a3e3e01.json",
       "display_name": "Weights \u0026 Biases",
       "category": "specialized",
       "description": "ML experiment tracking and model registry",
@@ -857,7 +857,7 @@
     }
   ],
   "stats": {
-    "total_models": 3018,
+    "total_models": 3021,
     "total_providers": 83
   }
 }
