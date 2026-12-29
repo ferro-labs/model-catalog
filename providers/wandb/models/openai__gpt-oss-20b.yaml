@@ -7,7 +7,7 @@ max_output_tokens: 131072
 pricing:
     input_per_m_tokens: 0.03
     output_per_m_tokens: 0.13
-    cache_read_per_m_tokens: null
+    cache_read_per_m_tokens: 0.03
     cache_write_per_m_tokens: null
     reasoning_per_m_tokens: null
     image_per_tile: null
@@ -35,16 +35,16 @@ lifecycle:
     sunset_date: null
     successor: null
 source: "https://models.dev/wandb/openai/gpt-oss-20b"
-updated_at: "2026-08-31"
+updated_at: "2026-12-28"
 tier: standard
 sources:
     pricing:
         url: "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-        verified_at: "2026-08-31"
+        verified_at: "2026-12-28"
         verified_by: scraper-litellm
-        snapshot_sha256: 7a42892d80ac2f158448131193a7dcc82361e18dc810dcd8235bac1789f47df7
+        snapshot_sha256: 11ebe74f62b49417a60aebf086f1bf33f9bf41d72eaae8e3924f54bfdb3f4215
         snapshot_branch: snapshots
-        confidence: medium
+        confidence: high
     context:
         url: "https://models.dev/api.json"
         verified_at: "2026-08-07"

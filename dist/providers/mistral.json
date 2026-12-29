@@ -1331,7 +1331,7 @@
     "pricing": {
       "input_per_m_tokens": 0.21,
       "output_per_m_tokens": 0.6,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.024999999999999998,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -1362,8 +1362,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-12-21",
-    "tier": "standard"
+    "updated_at": "2026-12-28",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-28",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "c14868850b8ac372e17a01809a486fbdc58cbd20574de6e5d41613c7693e8d92",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "mistral/mistral-5-nano": {
     "provider": "mistral",
@@ -1375,7 +1385,7 @@
     "pricing": {
       "input_per_m_tokens": 0.105,
       "output_per_m_tokens": 0.3,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.012499999999999999,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -1406,8 +1416,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-12-21",
-    "tier": "standard"
+    "updated_at": "2026-12-28",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-28",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "28b58cca05449c19b74a48bdfccf5ed6c5d4316c309a0f6b29711fc1ebc4fdd8",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "mistral/mistral-embed": {
     "provider": "mistral",
@@ -3267,7 +3287,7 @@
     "pricing": {
       "input_per_m_tokens": 1.4,
       "output_per_m_tokens": 4.4,
-      "cache_read_per_m_tokens": 0.14,
+      "cache_read_per_m_tokens": 0.18,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -3298,15 +3318,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-28",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-12-15",
+        "verified_at": "2026-12-28",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "958513bb68ff671a781027a32f61b7d9732453606c022825fe291b1a3df7cccb",
+        "snapshot_sha256": "2cd1f30288d584b60e708d8ca9e98238be3b2672bbe11d1d9c13bcfb18feaa8f",
         "snapshot_branch": "snapshots"
       }
     }

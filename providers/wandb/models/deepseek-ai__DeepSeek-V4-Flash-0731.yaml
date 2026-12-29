@@ -5,9 +5,9 @@ mode: chat
 context_window: 0
 max_output_tokens: 0
 pricing:
-    input_per_m_tokens: 0.13
-    output_per_m_tokens: 0.27
-    cache_read_per_m_tokens: 0.049999999999999996
+    input_per_m_tokens: 0.06
+    output_per_m_tokens: 0.18
+    cache_read_per_m_tokens: 0.015
     cache_write_per_m_tokens: null
     reasoning_per_m_tokens: null
     image_per_tile: null
@@ -35,13 +35,13 @@ lifecycle:
     sunset_date: null
     successor: null
 source: auto:litellm+models_dev
-updated_at: "2026-11-09"
+updated_at: "2026-12-28"
 tier: standard
 sources:
     pricing:
         url: "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-        verified_at: "2026-11-09"
+        verified_at: "2026-12-28"
         verified_by: scraper-litellm
-        snapshot_sha256: 1af0983ff09d598319b771b349ce7dfa08e71a7f0dec28fa04a21426449826fb
+        snapshot_sha256: 19b2d6247f27ad7b591273a4207df7f286f7f48c4c978041092335cd3ddd0a06
         snapshot_branch: snapshots
         confidence: high
